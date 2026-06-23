@@ -192,7 +192,7 @@ export default function Hero() {
               </motion.button>
 
               <motion.a
-                href="/resume.pdf"
+                href="/Harsh_Resume_AI.pdf"
                 download
                 className="btn-secondary flex items-center gap-2"
                 whileHover={{ scale: 1.05 }}
