@@ -122,30 +122,38 @@ export default function Projects() {
                   ))}
                 </div>
 
-                {/* Action buttons */}
-                <div className="flex gap-3">
-                  <motion.a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-xl glass border border-white/10 text-sm text-gray-300 hover:text-white hover:border-purple-500/40 transition-all duration-300"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <Github className="w-4 h-4" />
-                    GitHub
-                  </motion.a>
-                  <motion.a
-                    href={project.demo}
-                    className="flex items-center gap-2 px-4 py-2 rounded-xl text-sm text-white font-medium transition-all duration-300"
-                    style={{ background: 'linear-gradient(135deg, #A855F7, #FF6B9D)' }}
-                    whileHover={{ scale: 1.05, boxShadow: '0 0 20px rgba(168,85,247,0.4)' }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <ExternalLink className="w-4 h-4" />
-                    Live Demo
-                  </motion.a>
-                </div>
+                {/* Action buttons – only shown for projects that have links */}
+                {(project.githubUrl || project.demoUrl) && (
+                  <div className="flex gap-3">
+                    {project.githubUrl && (
+                      <motion.a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-4 py-2 rounded-xl glass border border-white/10 text-sm text-gray-300 hover:text-white hover:border-purple-500/40 transition-all duration-300"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <Github className="w-4 h-4" />
+                        GitHub
+                      </motion.a>
+                    )}
+                    {project.demoUrl && (
+                      <motion.a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 px-4 py-2 rounded-xl text-sm text-white font-medium transition-all duration-300"
+                        style={{ background: 'linear-gradient(135deg, #A855F7, #FF6B9D)' }}
+                        whileHover={{ scale: 1.05, boxShadow: '0 0 20px rgba(168,85,247,0.4)' }}
+                        whileTap={{ scale: 0.95 }}
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                        Live Demo
+                      </motion.a>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Bottom glow on hover */}

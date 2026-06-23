@@ -167,6 +167,8 @@ export const projects = [
     github: 'https://github.com/harsh-241',
     demo: '#',
     badge: '🛠️ Builder',
+    githubUrl: 'https://github.com/harshpatel0204/ai-website-builder',
+    demoUrl: 'https://ai-website-builder.streamlit.app',
   },
   {
     id: 8,
@@ -185,6 +187,8 @@ export const projects = [
     github: 'https://github.com/harsh-241',
     demo: '#',
     badge: '🔍 RAG',
+    githubUrl: 'https://github.com/harshpatel0204/rag-document-chatbot',
+    demoUrl: 'https://rag-document-chatbot.streamlit.app',
   },
 ]
 
