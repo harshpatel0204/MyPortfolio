@@ -169,7 +169,7 @@ export default function Projects() {
           className="text-center mt-12"
         >
           <motion.a
-            href="https://github.com/harsh-241"
+            href="https://github.com/harshpatel0204"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-3 rounded-full glass border border-purple-500/30 text-purple-300 hover:text-white hover:border-purple-500/60 transition-all duration-300 font-medium"

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'Gujarat',
     'India',
   ],
-  authors: [{ name: 'Harsh Patel', url: 'https://github.com/harsh-241' }],
+  authors: [{ name: 'Harsh Patel', url: 'https://github.com/harshpatel0204' }],
   creator: 'Harsh Patel',
   openGraph: {
     type: 'website',

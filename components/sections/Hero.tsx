@@ -221,7 +221,7 @@ export default function Hero() {
               className="flex items-center gap-4"
             >
               {[
-                { icon: Github, href: 'https://github.com/harsh-241', label: 'GitHub' },
+                { icon: Github, href: 'https://github.com/harshpatel0204', label: 'GitHub' },
                 { icon: Linkedin, href: 'https://www.linkedin.com/in/harsh-patel-3a7411218/', label: 'LinkedIn' },
                 { icon: Mail, href: 'mailto:harshhpatel0204@gmail.com', label: 'Email' },
               ].map(({ icon: Icon, href, label }) => (
